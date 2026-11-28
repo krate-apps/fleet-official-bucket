@@ -3,7 +3,7 @@
   "kind": "theme",
   "id": "org.fleet.theme.sand",
   "name": "Sand",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Fleet Sand appearance pack.",
   "homepage": "https://github.com/krate-apps/fleet-theme-sand",
   "source": {
@@ -21,8 +21,8 @@
   },
   "architecture": {
     "linux-amd64": {
-      "url": "https://github.com/krate-apps/fleet-theme-sand/releases/download/v1.0.0/org.fleet.theme.sand-linux-amd64.tar.gz",
-      "hash": "sha256:cf288810fa9834988783b5cf63090cf60479bb1aab3d00b6e575d8927d68c298"
+      "url": "https://github.com/krate-apps/fleet-theme-sand/releases/download/v1.0.1/org.fleet.theme.sand-linux-amd64.tar.gz",
+      "hash": "sha256:6c98a7fc7f8e5cb2da534d7aa157c182272de2d99b3cd662905f9ab1291e7eeb"
     }
   }
 }
