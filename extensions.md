@@ -25,7 +25,7 @@ Install from **Extensions** in the Fleet UI, or open a repository for details.
 | [MediaInfo](https://github.com/krate-apps/fleet-ext-mediainfo) | `org.fleet.mediainfo` | Inspect media files with MediaInfo. |
 | [Metrics](https://github.com/krate-apps/fleet-ext-metrics) | `org.fleet.metrics` | OpenMetrics endpoint for torrents, clients, disk, and jobs. |
 | [NFO](https://github.com/krate-apps/fleet-ext-nfo) | `org.fleet.nfo` | Find and display release NFO files. |
-| [NZB Bridge](https://github.com/krate-apps/fleet-ext-nzbbridge) | `org.fleet.nzbbridge` | Turn SABnzbd/NZBGet completed downloads into torrents and enqueue them via Fleet intake. |
+| [NZB to Torrent](https://github.com/krate-apps/fleet-ext-nzbbridge) | `org.fleet.nzb2torrent` | Turn SABnzbd/NZBGet completed downloads into torrents and enqueue them via Fleet intake. |
 | [Notifications](https://github.com/krate-apps/fleet-ext-notifications) | `org.fleet.notifications` | Torrent notifications via ntfy, Gotify, Slack, Pushover, or email. |
 | [Port Watch](https://github.com/krate-apps/fleet-ext-portwatch) | `org.fleet.portwatch` | Check whether the torrent listen port stays reachable and alert when it does not. |
 | [Post-add Check](https://github.com/krate-apps/fleet-ext-postaddcheck) | `org.fleet.postaddcheck` | Re-announce newly added torrents for a short window. |
