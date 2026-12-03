@@ -3,7 +3,7 @@
   "kind": "extension",
   "id": "org.fleet.discord",
   "name": "Discord",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Notify a Discord channel when torrents are added, finished, or removed.",
   "api": ">=1.0.0 <2.0.0",
   "homepage": "https://github.com/krate-apps/fleet-ext-discord",
@@ -22,8 +22,8 @@
   },
   "architecture": {
     "linux-amd64": {
-      "url": "https://github.com/krate-apps/fleet-ext-discord/releases/download/v1.0.0/org.fleet.discord-linux-amd64.tar.gz",
-      "hash": "sha256:42101e5602ba9e0d769eae20d2a4106c6b334e240166b7db0df8df597941774a"
+      "url": "https://github.com/krate-apps/fleet-ext-discord/releases/download/v1.0.1/org.fleet.discord-linux-amd64.tar.gz",
+      "hash": "sha256:1423ce39d22f9d97831f82d87bee1b91f9846eed598e88956cf6cefab4cd3fbf"
     }
   }
 }
