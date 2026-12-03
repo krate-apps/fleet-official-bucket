@@ -3,7 +3,7 @@
   "kind": "extension",
   "id": "org.fleet.servarrbridge",
   "name": "Servarr Bridge",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Receive Sonarr/Radarr/Prowlarr/Lidarr webhooks into Fleet intake.",
   "api": ">=1.0.0 <2.0.0",
   "homepage": "https://github.com/krate-apps/fleet-ext-servarrbridge",
@@ -22,8 +22,8 @@
   },
   "architecture": {
     "linux-amd64": {
-      "url": "https://github.com/krate-apps/fleet-ext-servarrbridge/releases/download/v1.0.1/org.fleet.servarrbridge-linux-amd64.tar.gz",
-      "hash": "sha256:899a96f260867f98f8f77d1a89345836dd9d2ba7b0a9c7d84ce11e1000dfef2f"
+      "url": "https://github.com/krate-apps/fleet-ext-servarrbridge/releases/download/v1.0.2/org.fleet.servarrbridge-linux-amd64.tar.gz",
+      "hash": "sha256:b1f1f1f59a96487299bb38c99870816af0c6df3c7ec2d69ecc01e43f9df6dd60"
     }
   }
 }
