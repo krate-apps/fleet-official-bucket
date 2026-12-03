@@ -3,7 +3,7 @@
   "kind": "extension",
   "id": "org.fleet.ratio",
   "name": "Ratio Groups",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Enforce ratio and seed-time rules by label.",
   "api": ">=1.0.0 <2.0.0",
   "homepage": "https://github.com/krate-apps/fleet-ext-ratio",
@@ -22,8 +22,8 @@
   },
   "architecture": {
     "linux-amd64": {
-      "url": "https://github.com/krate-apps/fleet-ext-ratio/releases/download/v1.0.0/org.fleet.ratio-linux-amd64.tar.gz",
-      "hash": "sha256:387fe227b021ae0bc352f42f45640a3594abfb3076f6f743bbc0511cd8a8fc07"
+      "url": "https://github.com/krate-apps/fleet-ext-ratio/releases/download/v1.0.1/org.fleet.ratio-linux-amd64.tar.gz",
+      "hash": "sha256:89f8a0e663861709b2dad090096e8a660bdc08b3d2281ecab42aea9c85b2c65b"
     }
   }
 }
