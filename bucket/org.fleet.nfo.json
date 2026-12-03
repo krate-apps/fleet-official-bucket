@@ -3,7 +3,7 @@
   "kind": "extension",
   "id": "org.fleet.nfo",
   "name": "NFO",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Find and display release NFO files.",
   "api": ">=1.0.0 <2.0.0",
   "homepage": "https://github.com/krate-apps/fleet-ext-nfo",
@@ -22,8 +22,8 @@
   },
   "architecture": {
     "linux-amd64": {
-      "url": "https://github.com/krate-apps/fleet-ext-nfo/releases/download/v1.0.0/org.fleet.nfo-linux-amd64.tar.gz",
-      "hash": "sha256:02cbfde1f7ca5aa9af21ffc4f6017b98011cf09536842ffcbefc6e94fd16ce7f"
+      "url": "https://github.com/krate-apps/fleet-ext-nfo/releases/download/v1.0.1/org.fleet.nfo-linux-amd64.tar.gz",
+      "hash": "sha256:acbfc27bc8283eea569c8642aa8818f72ae156ba01e2f1cb280628f3f889eaa6"
     }
   }
 }
