@@ -3,7 +3,7 @@
   "kind": "extension",
   "id": "org.fleet.xmpp",
   "name": "XMPP",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Notify an XMPP contact when a download finishes.",
   "api": ">=1.0.0 <2.0.0",
   "homepage": "https://github.com/krate-apps/fleet-ext-xmpp",
@@ -22,8 +22,8 @@
   },
   "architecture": {
     "linux-amd64": {
-      "url": "https://github.com/krate-apps/fleet-ext-xmpp/releases/download/v1.0.0/org.fleet.xmpp-linux-amd64.tar.gz",
-      "hash": "sha256:727da4234ce6eafac794ea4d8820b0ff3068784aa96c0e062c5cfe216262db08"
+      "url": "https://github.com/krate-apps/fleet-ext-xmpp/releases/download/v1.0.1/org.fleet.xmpp-linux-amd64.tar.gz",
+      "hash": "sha256:e447c0cbc3cad316a635f935d887ad33a17e317b10b57654b5cdea73696f881d"
     }
   }
 }
