@@ -3,7 +3,7 @@
   "kind": "extension",
   "id": "org.fleet.portwatch",
   "name": "Port Watch",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Check whether the torrent listen port stays reachable and alert when it does not.",
   "api": ">=1.0.0 <2.0.0",
   "homepage": "https://github.com/krate-apps/fleet-ext-portwatch",
@@ -22,8 +22,8 @@
   },
   "architecture": {
     "linux-amd64": {
-      "url": "https://github.com/krate-apps/fleet-ext-portwatch/releases/download/v1.0.1/org.fleet.portwatch-linux-amd64.tar.gz",
-      "hash": "sha256:767f11a56265388d43b76d156fb7732abf61b2b55b239fb1f7f42c5de08b5142"
+      "url": "https://github.com/krate-apps/fleet-ext-portwatch/releases/download/v1.0.2/org.fleet.portwatch-linux-amd64.tar.gz",
+      "hash": "sha256:8705e43a8465f150f3f2b7e20a93411e2d7282f4ff23106cd46f15c7566f07a5"
     }
   }
 }
