@@ -3,7 +3,7 @@
   "kind": "extension",
   "id": "org.fleet.rutracker_check",
   "name": "Tracker Check",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Check tracker topics for updated or deleted torrents.",
   "api": ">=1.0.0 <2.0.0",
   "homepage": "https://github.com/krate-apps/fleet-ext-rutracker_check",
@@ -22,8 +22,8 @@
   },
   "architecture": {
     "linux-amd64": {
-      "url": "https://github.com/krate-apps/fleet-ext-rutracker_check/releases/download/v1.0.0/org.fleet.rutracker_check-linux-amd64.tar.gz",
-      "hash": "sha256:5563fc842e0264c8c2f39563db497897491fcee96edd2f7ff6b35936e6122387"
+      "url": "https://github.com/krate-apps/fleet-ext-rutracker_check/releases/download/v1.0.1/org.fleet.rutracker_check-linux-amd64.tar.gz",
+      "hash": "sha256:b89a2316d7d68c6c6022976aa36cfba3f3d964a8f0f4558a29a5619fdd862568"
     }
   }
 }
