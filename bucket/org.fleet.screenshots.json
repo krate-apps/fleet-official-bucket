@@ -3,7 +3,7 @@
   "kind": "extension",
   "id": "org.fleet.screenshots",
   "name": "Screenshots",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Extract still frames from video files with ffmpeg.",
   "api": ">=1.0.0 <2.0.0",
   "homepage": "https://github.com/krate-apps/fleet-ext-screenshots",
@@ -22,8 +22,8 @@
   },
   "architecture": {
     "linux-amd64": {
-      "url": "https://github.com/krate-apps/fleet-ext-screenshots/releases/download/v1.0.0/org.fleet.screenshots-linux-amd64.tar.gz",
-      "hash": "sha256:55ce688376208e6d8fea50bd535c65829df800bbc9ca635b2139f4e2f52edd02"
+      "url": "https://github.com/krate-apps/fleet-ext-screenshots/releases/download/v1.0.1/org.fleet.screenshots-linux-amd64.tar.gz",
+      "hash": "sha256:3aa5ab2e25892cf3c13264fff435cb8d048bdefcddd34a59ed2b74b9013d540c"
     }
   }
 }
