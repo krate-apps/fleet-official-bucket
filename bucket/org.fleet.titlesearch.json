@@ -3,7 +3,7 @@
   "kind": "extension",
   "id": "org.fleet.titlesearch",
   "name": "Title Search",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Open external search links from torrent titles.",
   "api": ">=1.0.0 <2.0.0",
   "homepage": "https://github.com/krate-apps/fleet-ext-titlesearch",
@@ -22,8 +22,8 @@
   },
   "architecture": {
     "linux-amd64": {
-      "url": "https://github.com/krate-apps/fleet-ext-titlesearch/releases/download/v0.1.1/org.fleet.titlesearch-linux-amd64.tar.gz",
-      "hash": "sha256:4d432efdb34beabfdf2379ed9e7ec616f29e6a5c402e8743a8bf4bca50f0e230"
+      "url": "https://github.com/krate-apps/fleet-ext-titlesearch/releases/download/v0.1.2/org.fleet.titlesearch-linux-amd64.tar.gz",
+      "hash": "sha256:79aadb965b0ce6fe498792a897c17d6a66a7e67daf8b2eb771de78e21742b7ee"
     }
   }
 }
