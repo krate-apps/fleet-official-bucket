@@ -3,7 +3,7 @@
   "kind": "extension",
   "id": "org.fleet.blocklist",
   "name": "Blocklist",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Optional peer blocklist from URL lists; kick matching peers when enabled.",
   "api": ">=1.0.0 <2.0.0",
   "homepage": "https://github.com/krate-apps/fleet-ext-blocklist",
@@ -22,8 +22,8 @@
   },
   "architecture": {
     "linux-amd64": {
-      "url": "https://github.com/krate-apps/fleet-ext-blocklist/releases/download/v1.0.0/org.fleet.blocklist-linux-amd64.tar.gz",
-      "hash": "sha256:2765f01510b924a92f982a9f392d6531e6e55b98ee475c9bc23ef45d81f6004a"
+      "url": "https://github.com/krate-apps/fleet-ext-blocklist/releases/download/v1.0.1/org.fleet.blocklist-linux-amd64.tar.gz",
+      "hash": "sha256:947da133257dd418ae5d7b78ed22e4e342bd9cea056b6d10079c7b60f863e690"
     }
   }
 }
