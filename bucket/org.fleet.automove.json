@@ -3,7 +3,7 @@
   "kind": "extension",
   "id": "org.fleet.automove",
   "name": "Auto Move",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Run label and file actions when torrents finish or change state.",
   "api": ">=1.0.0 <2.0.0",
   "homepage": "https://github.com/krate-apps/fleet-ext-automove",
@@ -22,8 +22,8 @@
   },
   "architecture": {
     "linux-amd64": {
-      "url": "https://github.com/krate-apps/fleet-ext-automove/releases/download/v1.0.0/org.fleet.automove-linux-amd64.tar.gz",
-      "hash": "sha256:e7c4e71573479b2a67b7e940e7f89d95c156103eeed04cc13eefa675c2513e1c"
+      "url": "https://github.com/krate-apps/fleet-ext-automove/releases/download/v1.0.1/org.fleet.automove-linux-amd64.tar.gz",
+      "hash": "sha256:0c65f66c133878f3f7e41fa382f7a1707e7cdcbf01e90c58e86a0bebd2be287a"
     }
   }
 }
