@@ -3,7 +3,7 @@
   "kind": "extension",
   "id": "org.fleet.spectrogram",
   "name": "Spectrogram",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Render audio spectrograms with sox.",
   "api": ">=1.0.0 <2.0.0",
   "homepage": "https://github.com/krate-apps/fleet-ext-spectrogram",
@@ -22,8 +22,8 @@
   },
   "architecture": {
     "linux-amd64": {
-      "url": "https://github.com/krate-apps/fleet-ext-spectrogram/releases/download/v1.0.0/org.fleet.spectrogram-linux-amd64.tar.gz",
-      "hash": "sha256:bbd5b6669bb2373df185f5bc030b1ceab77d82b16fdc4d5f97dfab33fff40494"
+      "url": "https://github.com/krate-apps/fleet-ext-spectrogram/releases/download/v1.0.1/org.fleet.spectrogram-linux-amd64.tar.gz",
+      "hash": "sha256:8f41df091306a500a58fa7e1895eacb621e29a3af5b944a90a3bc83ce3fb3f5a"
     }
   }
 }
