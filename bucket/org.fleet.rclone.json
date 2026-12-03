@@ -3,7 +3,7 @@
   "kind": "extension",
   "id": "org.fleet.rclone",
   "name": "Rclone",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Copy or move completed downloads to allowlisted rclone remotes.",
   "api": ">=1.0.0 <2.0.0",
   "homepage": "https://github.com/krate-apps/fleet-ext-rclone",
@@ -22,8 +22,8 @@
   },
   "architecture": {
     "linux-amd64": {
-      "url": "https://github.com/krate-apps/fleet-ext-rclone/releases/download/v1.0.1/org.fleet.rclone-linux-amd64.tar.gz",
-      "hash": "sha256:01c078d13a04a9b6f84245e6b74710ff2fba08fc38b733cf9e15305bc72e898d"
+      "url": "https://github.com/krate-apps/fleet-ext-rclone/releases/download/v1.0.2/org.fleet.rclone-linux-amd64.tar.gz",
+      "hash": "sha256:e5c0d19fd2d088098036a424edee52283aefe0c1c7f72dc6cf80cdd68f75a639"
     }
   }
 }
